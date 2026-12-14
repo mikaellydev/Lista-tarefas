@@ -1,0 +1,10 @@
+# Arquivos gerados pelo Visual Studio
+.vs/
+bin/
+obj/
+Debug/
+Release/
+
+# Arquivos temporários
+*.user
+*.suo
